@@ -79,50 +79,7 @@ cafe-ordering-system/
 │
 └── README.md
 
-yaml
-Копировать код
 
----
-
-## Setup Instructions
-
-### 1. Install dependencies
-```bash
-cd backend
-npm install
-2. Configure environment variables
-Create a .env file inside the backend folder:
-
-env
-Копировать код
-MONGO_URI=your_mongodb_connection_string
-PORT=3000
-3. Seed menu data
-bash
-Копировать код
-node seedMenu.js
-This command inserts menu items with images into MongoDB.
-
-4. Run the server
-bash
-Копировать код
-node server.js
-Server will start on:
-
-arduino
-Копировать код
-http://localhost:3000
-5. Open the application
-Open a browser and go to:
-
-arduino
-Копировать код
-http://localhost:3000
-API Endpoints
-Authentication
-POST /api/register
-
-POST /api/login
 
 Menu
 GET /api/menu
