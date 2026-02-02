@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 min-h-screen text-gray-800">
+
+<div class="max-w-3xl mx-auto p-8">
+    <h2 class="text-3xl font-bold mb-6">Coffee Details</h2>
+    <div class="bg-white rounded-xl shadow p-6 mb-6">
+        <p id="coffee-name" class="text-xl font-semibold mb-2">Loading...</p>
+        <p id="coffee-description" class="text-gray-500 mb-4">Description will appear here.</p>
+        <div class="flex gap-4">
+            <button onclick="addIngredient()" class="bg-green-500 text-white px-4 py-2 rounded-xl hover:bg-green-600">Add Ingredient</button>
+            <button onclick="removeIngredient()" class="bg-red-500 text-white px-4 py-2 rounded-xl hover:bg-red-600">Remove Ingredient</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>document.addEventListener('DOMContentLoaded', fetchCoffeeDetails);</script>
+</body>
+</html>

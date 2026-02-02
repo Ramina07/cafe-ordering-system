@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login / Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-900 flex items-center justify-center min-h-screen">
+
+<div class="bg-white p-8 rounded-2xl shadow-2xl w-full max-w-md">
+    <div class="flex justify-around mb-8 border-b">
+        <button onclick="toggleAuth('login')" id="btn-login" class="pb-2 border-b-2 border-amber-700 font-bold">Login</button>
+        <button onclick="toggleAuth('register')" id="btn-register" class="pb-2 text-gray-400">Register</button>
+    </div>
+
+    <form id="auth-form" onsubmit="handleAuth(event)">
+        <input type="text" id="username" placeholder="Username" class="hidden w-full p-3 mb-4 border rounded-lg">
+        <input type="email" id="email" placeholder="Email" class="w-full p-3 mb-4 border rounded-lg" required>
+        <input type="password" id="password" placeholder="Password" class="w-full p-3 mb-6 border rounded-lg" required>
+        <button type="submit" id="auth-submit" class="w-full bg-amber-700 text-white p-3 rounded-lg font-bold hover:bg-amber-800">Login</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

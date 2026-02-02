@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumina Cafe — Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-gray-800 min-h-screen">
+
+<!-- NAVBAR -->
+<nav class="bg-white shadow-sm px-10 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-primary">☕ Lumina Cafe</h1>
+    <div class="flex gap-6 font-medium">
+        <a href="index.html" class="hover:text-primary">Dashboard</a>
+        <a href="menu.html" class="border-b-2 border-primary pb-1">Menu</a>
+        <a href="order.html" class="hover:text-primary">Orders</a>
+        <a href="ingredients.html" class="hover:text-primary">Inventory</a>
+        <a href="login.html" class="hover:text-primary">Login</a>
+    </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 lg:grid-cols-4 gap-10">
+
+    <!-- Menu -->
+    <section class="lg:col-span-3">
+        <h2 class="text-3xl font-bold mb-6">Our Coffee Menu</h2>
+        <div id="coffee-list" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+            <!-- Coffee items will be loaded here from MongoDB -->
+        </div>
+    </section>
+
+    <!-- Cart -->
+    <aside class="bg-white rounded-2xl shadow p-6 h-fit sticky top-6">
+        <h3 class="text-xl font-bold mb-4">Your Cart</h3>
+        <div id="cart-items" class="space-y-4 text-sm">
+            <p class="text-gray-400">Cart is empty</p>
+        </div>
+        <div class="border-t mt-4 pt-4">
+            <div class="flex justify-between font-semibold">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+            <button onclick="checkout()" class="mt-4 w-full bg-primary text-white py-2 rounded-xl hover:bg-amber-800 transition">
+                Place Order
+            </button>
+        </div>
+    </aside>
+
+</main>
+
+<footer class="text-center text-sm text-gray-400 py-6">
+    © 2026 Lumina Cafe
+</footer>
+
+<script src="script.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', fetchCoffees);
+</script>
+</body>
+</html>
