@@ -81,30 +81,7 @@ cafe-ordering-system/
 
 
 
-Menu
-GET /api/menu
 
-Orders
-GET /api/orders
-
-POST /api/orders
-
-DELETE /api/orders/:id
-
-Ingredients
-GET /api/ingredients
-
-PATCH /api/ingredients/:id
-
-Statistics
-GET /api/stats
-
-Notes
-Authentication uses a simplified token system (user ID).
-
-Passwords are stored in plain text for educational purposes.
-
-The project is not intended for production use.
 
 Conclusion
 This project demonstrates a complete full-stack workflow including frontend, backend, and database interaction.
